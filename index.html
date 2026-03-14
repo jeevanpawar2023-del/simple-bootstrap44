@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment No 4B Output</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        h1{
+            margin-bottom: 40px;
+        }
+
+        #content{
+            font-size: 20px;
+            margin: 20px;
+            color: #333;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>EXPERIMENT NO 4B OUTPUT</h1>
+
+<p id="content">Click the button to update the content.</p>
+
+<button onclick="updateContent()">Update Content</button>
+
+<script>
+function updateContent()
+{
+    document.getElementById("content").innerHTML =
+    "<b>Content Updated Successfully</b><br><br>" +
+    "JavaScript DOM manipulation allows dynamic updates without reloading the page!";
+}
+</script>
+
+</body>
+</html>
